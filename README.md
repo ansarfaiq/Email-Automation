@@ -5,6 +5,7 @@ All-in-One Email Automation Software with Multi-Account Rotation, Campaign Manag
 ## Software Features
 
 ### 1. Dashboard
+![Email Automation Dashboard](Dahboard.png)
 Get an overview of your email marketing activity from one place. View total emails, sent emails, pending emails, replies, follow-ups, unsubscribes, and bounced emails. Monitor campaign progress and account activity.
 
 ### 2. Email Accounts
